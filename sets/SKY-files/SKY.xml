@@ -5,14 +5,74 @@
 			<name>SKY</name>
 			<longname>Under The Broken Sky</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-26</releasedate>
+			<releasedate>2026-12-17</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/0.png" num="73">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/1.png" num="70">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/2.png" num="72">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/3.png" num="69">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
 			<name>Shade SKY</name>
 			<text>Menace</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/0.png" num="2">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/4.png" num="2">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -30,7 +90,7 @@
 		<card>
 			<name>Shard SKY</name>
 			<text>{2}, Sacrifice this enchantment: Scry 1, then draw a card.</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/1.png" num="1">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/5.png" num="1">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -45,7 +105,7 @@
 		<card>
 			<name>Spirit SKY</name>
 			<text>Flying</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/2.png" num="3">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/6.png" num="3">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -61,9 +121,72 @@
 			<token>1</token>
 		</card>
 		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/7.png" num="71">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Murmuring Volume</name>
+			<text>{T}: Add one mana of any color
+{2}, {T}, Discard a card: Draw a card.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/8.png" num="67">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Book</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Despondent Guard</name>
+			<text>When this creature dies, create a 1/1 white and black Spirit creature token with flying.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/9.png" num="23">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slip Into Shadow</name>
+			<text>Target creature you control gains deathtouch and lifelink until end of turn. When that creature dies this turn, stash it. (Look at it, then exile it face-down. As an instant, discard a card to put a stashed card you own into your hand.)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/10.png" num="27">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
 			<name>Gaze Into Nothing</name>
 			<text>Target opponent loses 2 life and discards two cards.</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/4.png" num="9">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/11.png" num="24">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -79,7 +202,7 @@
 		<card>
 			<name>Viashino Seeker</name>
 			<text>When this creature enters, mill four cards. You may put an enchantment or land card from among them into your hand.</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/5.png" num="18">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/12.png" num="39">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -97,7 +220,7 @@
 			<name>Red Watch Defector</name>
 			<text>Haste
 Skybreak — When this creature attacks, you may sacrifice an enchantment. If you do, it gets +1/+2 until end of turn.</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/6.png" num="17">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/13.png" num="35">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -112,10 +235,87 @@ Skybreak — When this creature attacks, you may sacrifice an enchantment. If yo
 			<tablerow>2</tablerow>
 		</card>
 		<card>
+			<name>Vengeful Broken</name>
+			<text>Embody {3}{R}{R} ({3}{R}{R}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
+During your turn, this creature gets +2/+0.
+---
+(Back): Bond of Fury</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/14_front.png" num="37a">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Shade Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Bond of Fury</related>
+		</card>
+		<card>
+			<name>Bond of Fury</name>
+			<text>Enchant creature
+When this Aura enters, enchanted creature deals damage equal to its power to target creature.
+Enchanted creature has menace.
+---
+(Front): Vengeful Broken</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/14_back.png" num="37b">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Enchantment — Aura Blessing</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Vengeful Broken</related>
+		</card>
+		<card>
+			<name>Oroza Outcast</name>
+			<text>Trample
+Whenever this creature enters, create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/16.png" num="34">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Corrupted Bondblade</name>
+			<text>When this creature enters, create a 2/2 red and black Shade creature token with menace.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/17.png" num="32">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
 			<name>Engulf in Flames</name>
-			<text>This spell deals 6 damage to target creature.
+			<text>Engulf in Flames deals 6 damage to target creature.
 Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/7.png" num="16">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/18.png" num="33">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -129,13 +329,66 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<tablerow>3</tablerow>
 		</card>
 		<card>
+			<name>Tormented Mavar</name>
+			<text>Flash
+Flying
+Mayhem {U} (You may cast this card from your graveyard for {U} if you discarded it this turn. Timing rules still apply.)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/19.png" num="19">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cunning Stasiscrafter</name>
+			<text>When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/20.png" num="13">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Woeful Sellam</name>
+			<text>Whenever an enchantment you control enters, put a +1/+1 counter on this creature. It can&apos;t be blocked this turn. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/21.png" num="22">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
 			<name>Seza Stalwart</name>
-			<text>Actualize {2}{U} ({2}{U}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
+			<text>Embody {2}{U} ({2}{U}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
 Vigilance
 When this creature enters, draw a card, then discard a card.
 ---
 (Back): Auroral Ascension</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/8_front.png" num="7a">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/22_front.png" num="17a">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -152,16 +405,16 @@ When this creature enters, draw a card, then discard a card.
 		</card>
 		<card>
 			<name>Auroral Ascension</name>
-			<text>(If you control another Role on enchanted creature, put that one into the graveyard.)
+			<text>(You may also cast this side from your hand.)
 Enchant creature
 Enchanted creature gets +2/+2 and has flying.
 ---
 (Front): Seza Stalwart</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/8_back.png" num="7b">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/22_back.png" num="17b">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
-				<type>Enchantment — Aura Role</type>
+				<type>Enchantment — Aura Blessing</type>
 				<maintype>Enchantment</maintype>
 				<manacost>1U</manacost>
 				<cmc>2</cmc>
@@ -172,18 +425,49 @@ Enchanted creature gets +2/+2 and has flying.
 			<related attach="transform">Seza Stalwart</related>
 		</card>
 		<card>
-			<name>Ad Hominem</name>
-			<text>This spell costs {1} less to cast if you&apos;ve discarded another card this turn.
-Counter target spell.
-Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you discarded it this turn. Timing rules still apply.)</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/9.png" num="4">SKY</set>
+			<name>Shore Up</name>
+			<text>Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it. (It can&apos;t be the target of spells or abilities your opponents control.)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/24.png" num="18">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>1UU</manacost>
-				<cmc>3</cmc>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Keen Observation</name>
+			<text>Stash the top card of your library. (Look at it, then exile it face-down. As an instant, discard a card to put a stashed card you own into your hand.)
+Draw a card.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/25.png" num="15">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Let Go</name>
+			<text>The owner of target nonland permanent puts it on their choice of the top or bottom of their library. Scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/26.png" num="16">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 			</prop>
@@ -192,7 +476,7 @@ Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you disc
 		<card>
 			<name>Grizzled Inspector</name>
 			<text>When this creature enters, create a Shard token. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/10.png" num="2">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/27.png" num="5">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -202,7 +486,7 @@ Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you disc
 				<cmc>1</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>1/1</pt>
+				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -211,7 +495,7 @@ Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you disc
 			<text>Defender, vigilance
 As long as you&apos;ve scried or surveilled this turn, this creature can attack as though it didn&apos;t have defender.
 {3}{W}: Scry 1. (Look at the top card of your library. You may put that card on the bottom of your library.)</text>
-			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/11.png" num="1">SKY</set>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/28.png" num="2">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -226,10 +510,122 @@ As long as you&apos;ve scried or surveilled this turn, this creature can attack 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
+			<name>Red Watch Initiate</name>
+			<text>Whenever another creature you control enters, you gain 1 life. If it&apos;s a Spirit, put a +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/29.png" num="7">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Determined Protector</name>
+			<text>Skybreak — When this creature attacks, you may sacrifice an enchantment. If you do, this creature gets +1/+1 and gains lifelink until end of turn.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/30.png" num="4">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Departed Guide</name>
+			<text>Embody {2}{W} ({2}{W}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
+When this creature enters, you gain 3 life and scry 2.
+---
+(Back): Indefatigable Bond</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/31_front.png" num="3a">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Spirit Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Indefatigable Bond</related>
+		</card>
+		<card>
+			<name>Indefatigable Bond</name>
+			<text>(You may also cast this side from your hand.)
+Enchant creature
+When this Aura enters, create a 1/1 white and black Spirit creature token with flying.
+Enchanted creature gets +1/+1 and has first strike.
+---
+(Front): Departed Guide</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/31_back.png" num="3b">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Enchantment — Aura Blessing</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Departed Guide</related>
+		</card>
+		<card>
+			<name>Cast Beyond The Veil</name>
+			<text>When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield. Scry 1.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/33.png" num="1">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Light of Hope</name>
+			<text>Choose one —
+• You gain 4 life.
+• Destroy target enchantment.
+• Put a +1/+1 counter on target creature.</text>
+			<set rarity="common" picurl="https://stickmsets.github.io/sets/SKY-files/img/34.png" num="6">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
 			<name>Wastewood Opportunist</name>
 			<text>Deathtouch
-{1}, Sacrifice another creature: Create a Shard token.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/13.png" num="12">SKY</set>
+{1}, Sacrifice another creature: Create a Shard token. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/35.png" num="28">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -246,7 +642,7 @@ As long as you&apos;ve scried or surveilled this turn, this creature can attack 
 		<card>
 			<name>Hack Away</name>
 			<text>Destroy target creature with total power and toughness 8 or less.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/14.png" num="10">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/36.png" num="25">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -260,13 +656,45 @@ As long as you&apos;ve scried or surveilled this turn, this creature can attack 
 			<tablerow>3</tablerow>
 		</card>
 		<card>
+			<name>Why Are The Spirits Angry?</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/37.png" num="29">SKY</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga Case</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Who Stands Against Disaster?</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/38.png" num="40">SKY</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga Case</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
 			<name>Keeper of the Old Ways</name>
-			<text>Actualize {1}{W}{U} ({1}{W}{U}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
+			<text>Embody {1}{W}{U} ({1}{W}{U}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
 Flying
 At the beginning of your upkeep, create a 1/1 white and black Spirit creature token with flying.
 ---
 (Back): Seek Refuge</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/15_front.png" num="28a">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/39_front.png" num="50a">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -283,16 +711,15 @@ At the beginning of your upkeep, create a 1/1 white and black Spirit creature to
 		</card>
 		<card>
 			<name>Seek Refuge</name>
-			<text>(If you control another Role on enchanted creature, put that one into the graveyard.)
-Enchant creature
+			<text>Enchant creature
 If you control enchanted creature, it gets +1/+1 and has ward {2}. Otherwise, it can&apos;t attack or block and it loses all abilities.
 ---
 (Front): Keeper of the Old Ways</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/15_back.png" num="28b">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/39_back.png" num="50b">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
-				<type>Enchantment — Aura Role</type>
+				<type>Enchantment — Aura Blessing</type>
 				<maintype>Enchantment</maintype>
 				<manacost>WU</manacost>
 				<cmc>2</cmc>
@@ -307,7 +734,7 @@ If you control enchanted creature, it gets +1/+1 and has ward {2}. Otherwise, it
 			<text>Flash
 Flying
 When this creature enters, draw a card. If you control another Spirit, you gain 3 life.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/16.png" num="29">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/41.png" num="51">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -325,7 +752,7 @@ When this creature enters, draw a card. If you control another Spirit, you gain 
 			<name>Sky-Mad Occultist</name>
 			<text>This spell costs {2} less to cast for each card you&apos;ve discarded this turn.
 Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} if you discarded it this turn. Timing rules still apply.)</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/17.png" num="36">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/42.png" num="58">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -342,7 +769,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 		<card>
 			<name>Thirst for Memories</name>
 			<text>Draw three cards, then discard two cards unless you discard a card and lose 2 life.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/18.png" num="41">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/43.png" num="63">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -359,7 +786,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 			<name>Champion of the Broken</name>
 			<text>Menace
 {B}: Target attacking creature gets +1/+1 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/19.png" num="23">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/44.png" num="45">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -376,7 +803,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 		<card>
 			<name>Overwhelming Darkness</name>
 			<text>Create two 2/2 red and black Shade creature tokens with menace. Then creatures you control gain trample and haste until end of turn.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/20.png" num="30">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/45.png" num="52">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -391,11 +818,11 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 		</card>
 		<card>
 			<name>Solitary Survivalist</name>
-			<text>When this creature enters, choose one:
+			<text>When this creature enters, choose one — 
 • Put a +1/+1 counter on this creature. It gains haste until end of turn.
 • This creature fights another target creature you don&apos;t control.
 • Create a Shard token. You gain 2 life. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/21.png" num="37">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/46.png" num="59">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -412,7 +839,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 		<card>
 			<name>Ashen Harvest</name>
 			<text>Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. When you do, Ashen Harvest deals 3 damage to any target.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/22.png" num="19">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/47.png" num="41">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -429,7 +856,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 			<name>Seer of the Wastewood</name>
 			<text>If one or more tokens would be created under your control, those tokens plus an additional Shard token are created instead. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)
 {3}, Sacrifice three Shards: Scry 3, then draw three cards.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/23.png" num="34">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/48.png" num="56">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -447,7 +874,7 @@ Mayhem {4}{UB}{UB} (You may cast this card from your graveyard for {4}{UB}{UB} i
 			<name>Ruintender Baloth</name>
 			<text>Trample
 When this creature deals combat damage to a player, create a Shard token. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/24.png" num="32">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/49.png" num="54">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -465,7 +892,7 @@ When this creature deals combat damage to a player, create a Shard token. (It&ap
 			<name>Enduring Bladesworn</name>
 			<text>Lifelink
 When this creature attacks, choose a card name, then you may reveal the top card of your library. If you revealed a card with the chosen name this way, draw a card and this creature gains +2/+0 and menace until end of turn.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/25.png" num="25">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/50.png" num="47">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -484,7 +911,7 @@ When this creature attacks, choose a card name, then you may reveal the top card
 			<text>Flying
 When this creature enters or leaves the battlefield, each opponent loses 1 life and you gain 1 life. Scry 1.
 {W}{B}: Return this creature to its owner&apos;s hand. Activate only during your turn.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/26.png" num="20">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/51.png" num="42">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -502,7 +929,7 @@ When this creature enters or leaves the battlefield, each opponent loses 1 life 
 			<name>Broken-Bond Battlemage</name>
 			<text>Flash
 Whenever you cast a spell during an opponent&apos;s turn, create a 2/2 red and black Shade creature token with menace. This ability triggers only once each turn.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/27.png" num="21">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/52.png" num="43">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -518,11 +945,11 @@ Whenever you cast a spell during an opponent&apos;s turn, create a 2/2 red and b
 		</card>
 		<card>
 			<name>Scatter</name>
-			<text>Choose one or more: 
+			<text>Choose one or more —
 • Gain control of target creature until end of turn. Untap it. It gains haste until end of turn.
 • Target creature can&apos;t block this turn.
 • Return target creature to its owner&apos;s hand.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/28.png" num="33">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/53.png" num="55">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -539,7 +966,7 @@ Whenever you cast a spell during an opponent&apos;s turn, create a 2/2 red and b
 			<name>Candlelight Keeper</name>
 			<text>Deathtouch
 Whenever a creature enters your graveyard from anywhere, each opponent loses 1 life.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/29.png" num="22">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/54.png" num="44">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -557,7 +984,7 @@ Whenever a creature enters your graveyard from anywhere, each opponent loses 1 l
 			<name>Reduce to Parts</name>
 			<text>As an additional cost to cast this spell, sacrifice a creature.
 Mill four cards, then return a creature card from your graveyard to the battlefield.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/30.png" num="31">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/55.png" num="53">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -574,7 +1001,7 @@ Mill four cards, then return a creature card from your graveyard to the battlefi
 			<name>Intrepid Survivalist</name>
 			<text>Vigilance
 Skybreak — When this creature attacks, you may sacrifice an enchantment. If you do, create two 1/1 white and black Spirit creature tokens that are tapped and attacking.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/31.png" num="26">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/56.png" num="48">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -593,7 +1020,7 @@ Skybreak — When this creature attacks, you may sacrifice an enchantment. If yo
 			<text>When this enchantment enters and at the beginning of your upkeep, exile the top card of your library.
 When this enchantment leaves the battlefield, you may play each card exiled with it until the end of your next turn.
 {1}{R}{W}: Sacrifice this enchantment.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/32.png" num="39">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/57.png" num="61">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -610,7 +1037,7 @@ When this enchantment leaves the battlefield, you may play each card exiled with
 			<name>Seza-Blessed Scholar</name>
 			<text>Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
 Enchantment spells you cast cost {1} less to cast.</text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/33.png" num="35">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/58.png" num="57">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -627,7 +1054,7 @@ Enchantment spells you cast cost {1} less to cast.</text>
 		<card>
 			<name>What Was Life Like Before?</name>
 			<text></text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/34.png" num="42">SKY</set>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/59.png" num="64">SKY</set>
 			<prop>
 				<layout>saga</layout>
 				<side>front</side>
@@ -641,9 +1068,75 @@ Enchantment spells you cast cost {1} less to cast.</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
+			<name>What Happened to Rustfell?</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/60.png" num="38">SKY</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga Case</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>What Lies Beyond The Veil?</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/61.png" num="21">SKY</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga Case</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ad Hominem</name>
+			<text>This spell costs {1} less to cast if you&apos;ve discarded another card this turn.
+Counter target spell unless its controller pays {3}.
+Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you discarded it this turn. Timing rules still apply.)</text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/62.png" num="10">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Why Does Silverlight Stand?</name>
+			<text></text>
+			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/63.png" num="9">SKY</set>
+			<prop>
+				<layout>saga</layout>
+				<side>front</side>
+				<type>Enchantment — Saga Case</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
 			<name>Monument to Invasion</name>
 			<text>For each colored mana symbol in a cost, you may pay 2 life rather than pay that mana.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/35.png" num="44">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/64.png" num="66">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -657,7 +1150,7 @@ Enchantment spells you cast cost {1} less to cast.</text>
 		<card>
 			<name>Yixlid Jailer</name>
 			<text>Cards in graveyards lose all abilities.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/36.png" num="14">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/65.png" num="30">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -675,7 +1168,7 @@ Enchantment spells you cast cost {1} less to cast.</text>
 			<name>Rend The Mind</name>
 			<text>Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card. Then if this spell&apos;s mayhem cost was paid, repeat that process X times.
 Mayhem {X}{B}{B}{B} (You may cast this card from your graveyard for {X}{B}{B}{B} if you discarded it this turn. Timing rules still apply.)</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/37.png" num="11">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/66.png" num="26">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -693,7 +1186,7 @@ Mayhem {X}{B}{B}{B} (You may cast this card from your graveyard for {X}{B}{B}{B}
 			<text>This land enters tapped.
 {T}: Add {C}. You gain 1 life.
 {4}: Until end of turn, this land becomes a 1/6 Wall creature with defender, reach, and ward {3}. It&apos;s still a land. (Whenever this land becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/38.png" num="45">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/67.png" num="68">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -711,7 +1204,7 @@ Mayhem {X}{B}{B}{B} (You may cast this card from your graveyard for {X}{B}{B}{B}
 • For each spell an opponent controls, counter that spell unless that player pays {2}.
 • Scry 1, then draw a card.
 • You gain 4 life.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/39.png" num="38">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/68.png" num="60">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -728,7 +1221,7 @@ Mayhem {X}{B}{B}{B} (You may cast this card from your graveyard for {X}{B}{B}{B}
 			<name>Tarnishland Diplomat</name>
 			<text>As this creature enters, choose a creature an opponent controls.
 Whenever the chosen creature&apos;s controller attacks you, destroy it.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/40.png" num="40">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/69.png" num="62">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -743,10 +1236,70 @@ Whenever the chosen creature&apos;s controller attacks you, destroy it.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
+			<name>Doral of The Red Watch</name>
+			<text>Protection from Spirits and from Shades (This creature can&apos;t be blocked, targeted or dealt damage by Spirits or Shades.)
+At the beginning of combat on your turn, create a 1/1 red Soldier creature token with haste. It attacks this combat if able.
+Whenever a creature you control deals combat damage, if it damaged a player, put a +1/+1 counter on it. Otherwise, each opponent loses 1 life.</text>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/70.png" num="46">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2RWB</manacost>
+				<cmc>5</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spiteful Emberrager</name>
+			<text>Embody {2}{R}{R} ({2}{R}{R}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
+When this creature enters, it deals 1 damage to up to one target creature. That creature can&apos;t block this turn.
+---
+(Back): Magmatic Rencarnation</text>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/71_front.png" num="36a">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Shade Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Magmatic Rencarnation</related>
+		</card>
+		<card>
+			<name>Magmatic Rencarnation</name>
+			<text>Enchant creature
+Enchanted creature has &quot;{1}, {T}: Create a token that&apos;s a copy of this creature, except it has haste. Sacrifice that token at the beginning of the next end step.&quot;
+---
+(Front): Spiteful Emberrager</text>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/71_back.png" num="36b">SKY</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Enchantment — Aura Blessing</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Spiteful Emberrager</related>
+		</card>
+		<card>
 			<name>Azra Thoughtbinder</name>
 			<text>Flash
 If an opponent would draw a card, if it&apos;s not their turn, instead they create a Shard token. (It&apos;s an enchantment with &quot;{2}, Sacrifice this token: Scry 1, then draw a card.&quot;)</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/41.png" num="5">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/73.png" num="12">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -762,8 +1315,8 @@ If an opponent would draw a card, if it&apos;s not their turn, instead they crea
 		</card>
 		<card>
 			<name>Visions of Calamity</name>
-			<text>Reveal the top seven cards of your library. An opponent chooses two and shuffles them into your deck. You choose two and add them to your hand. Put each other card revealed this way into your graveyard.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/42.png" num="8">SKY</set>
+			<text>Reveal the top seven cards of your library. An opponent chooses two of them and shuffles them into your deck. You choose two of them and put them to your hand. Put each other card revealed this way into your graveyard.</text>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/74.png" num="20">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -777,10 +1330,26 @@ If an opponent would draw a card, if it&apos;s not their turn, instead they crea
 			<tablerow>3</tablerow>
 		</card>
 		<card>
+			<name>Archive of Legacy</name>
+			<text>Whenever you draw a card, stash the top card of your library. (Look at it, then exile it face-down. As an instant, discard a card to put a stashed card you own into your hand.)</text>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/75.png" num="11">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
 			<name>War-Wing Seza</name>
 			<text>Flying
 Skybreak — When this creature attacks, you may sacrifice an enchantment. If you do, return target nonenchantment permanent card with mana value 3 or less from your graveyard to the battlefield tapped.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/43.png" num="3">SKY</set>
+			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/76.png" num="8">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -795,50 +1364,13 @@ Skybreak — When this creature attacks, you may sacrifice an enchantment. If yo
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Doral of The Red Watch</name>
-			<text>Protection from Spirits and from Shades (This creature can&apos;t be blocked, targeted or dealt damage by Spirits or Shades.)
-At the beginning of combat on your turn, create a 1/1 red Soldier creature token. That token gains haste until end of turn and attacks this combat if able.
-Whenever a creature you control deals combat damage, if it damaged a player, put a +1/+1 counter on it. Otherwise, each opponent loses 1 life.</text>
-			<set rarity="rare" picurl="https://stickmsets.github.io/sets/SKY-files/img/44.png" num="24">SKY</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Legendary Creature — Human Knight</type>
-				<maintype>Creature</maintype>
-				<manacost>2RWB</manacost>
-				<cmc>5</cmc>
-				<colors>WBR</colors>
-				<coloridentity>WBR</coloridentity>
-				<pt>4/3</pt>
-			</prop>
-			<tablerow>2</tablerow>
-		</card>
-		<card>
-			<name>Blood Eclipse</name>
-			<text>Nonbasic lands lose all abilities that aren&apos;t mana abilities.
-{1}{R}: Put an eclipse counter on this enchantment.
-As long as there are five or more eclipse counters on here, nonbasic lands are Mountains.</text>
-			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/45.png" num="15">SKY</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Enchantment</type>
-				<maintype>Enchantment</maintype>
-				<manacost>2R</manacost>
-				<cmc>3</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
-			</prop>
-			<tablerow>1</tablerow>
-		</card>
-		<card>
 			<name>Kaya, Prodigal Daughter</name>
-			<text>Actualize {3}{W}{B}(Create a token of this planeswalker&apos;s back face attached to it. Actualize only as a sorcery.)
+			<text>Embody {3}{W}{B} ({3}{W}{B}: Create a token of this creature&apos;s back face attached to it. Actualize only as a sorcery.)
 [+1]: Scry 1. You may exile a creature you control. If you do, draw a card.
 [-3]: Create a token that&apos;s a copy of a creature card exiled with Kaya, except it&apos;s a 1/1 black and white Spirit creature token with flying in addition to its other types.
 ---
 (Back): Ethereal Virtue</text>
-			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/46_front.png" num="27a">SKY</set>
+			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/77_front.png" num="49a">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -861,11 +1393,11 @@ Creatures you don&apos;t control get -1/-1.
 Whenever you activate an ability of enchanted permanent, each opponent loses 2 life and you gain 2 life. This ability triggers only once each turn.
 ---
 (Front): Kaya, Prodigal Daughter</text>
-			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/46_back.png" num="27b">SKY</set>
+			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/77_back.png" num="49b">SKY</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
-				<type>Enchantment — Aura Role</type>
+				<type>Enchantment — Aura Blessing</type>
 				<maintype>Enchantment</maintype>
 				<manacost>2WB</manacost>
 				<cmc>4</cmc>
@@ -880,7 +1412,7 @@ Whenever you activate an ability of enchanted permanent, each opponent loses 2 l
 			<text>Flash
 If a nontoken creature an opponent controls would leave the battlefield, instead exile it and create a 1/1 white and black Spirit creature token with flying.
 Exhaust — {6}{B}{B}: Yixl becomes a God. Put an indestructible counter on him. Then put each creature exiled with him onto the battlefield under your control. Activate only if there are six or more creatures exiled with Yixl. (Activate each exhaust ability only once.)</text>
-			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/48.png" num="43">SKY</set>
+			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/79.png" num="65">SKY</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -895,25 +1427,27 @@ Exhaust — {6}{B}{B}: Yixl becomes a God. Put an indestructible counter on him.
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Why Are The Spirits Angry?</name>
-			<text></text>
-			<set rarity="uncommon" picurl="https://stickmsets.github.io/sets/SKY-files/img/49.png" num="13">SKY</set>
+			<name>Blood Eclipse</name>
+			<text>Nonbasic lands lose all abilities that aren&apos;t mana abilities.
+{1}{R}: Put an eclipse counter on this enchantment. Activate only as a sorcery.
+As long as there are five or more eclipse counters on this enchantment, nonbasic lands are Mountains.</text>
+			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/80.png" num="31">SKY</set>
 			<prop>
-				<layout>saga</layout>
+				<layout>normal</layout>
 				<side>front</side>
-				<type>Enchantment — Saga Case</type>
+				<type>Enchantment</type>
 				<maintype>Enchantment</maintype>
-				<manacost>1B</manacost>
-				<cmc>2</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
 			<name>How Much Time is Left?</name>
 			<text></text>
-			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/50.png" num="6">SKY</set>
+			<set rarity="mythic" picurl="https://stickmsets.github.io/sets/SKY-files/img/81.png" num="14">SKY</set>
 			<prop>
 				<layout>saga</layout>
 				<side>front</side>

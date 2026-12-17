@@ -1,132 +1,312 @@
 ﻿[
     {
         "card_name": "War-Wing Seza",
-        "number": 3,
+        "number": 8,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "43"
+        "position": "76"
     },
     {
         "card_name": "How Much Time is Left?",
-        "number": 6,
+        "number": 14,
         "shape": "saga",
         "set": "SKY",
         "rotated": false,
-        "position": "50"
+        "position": "81"
     },
     {
         "card_name": "Rend The Mind",
+        "number": 26,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "66"
+    },
+    {
+        "card_name": "Blood Eclipse",
+        "number": 31,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "80"
+    },
+    {
+        "card_name": "Who Stands Against Disaster?",
+        "number": 40,
+        "shape": "saga",
+        "set": "SKY",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "Why Does Silverlight Stand?",
+        "number": 9,
+        "shape": "saga",
+        "set": "SKY",
+        "rotated": false,
+        "position": "63"
+    },
+    {
+        "card_name": "Archive of Legacy",
         "number": 11,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "37"
+        "position": "75"
     },
     {
-        "card_name": "Blood Eclipse",
-        "number": 15,
+        "card_name": "Yixlid Jailer",
+        "number": 30,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "45"
+        "position": "65"
+    },
+    {
+        "card_name": "Spiteful Emberrager",
+        "number": 36,
+        "shape": "modal double faced",
+        "set": "SKY",
+        "rotated": false,
+        "position": "71"
     },
     {
         "card_name": "Viashino Seeker",
-        "number": 18,
+        "number": 39,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "5"
+        "position": "12"
     },
     {
-        "card_name": "Citadel Sentinel",
+        "card_name": "Cast Beyond The Veil",
         "number": 1,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "11"
+        "position": "33"
     },
     {
         "card_name": "Azra Thoughtbinder",
-        "number": 5,
+        "number": 12,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "41"
+        "position": "73"
     },
     {
-        "card_name": "Yixlid Jailer",
-        "number": 14,
+        "card_name": "Hack Away",
+        "number": 25,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
         "position": "36"
     },
     {
-        "card_name": "Engulf in Flames",
-        "number": 16,
-        "shape": "normal",
+        "card_name": "What Happened to Rustfell?",
+        "number": 38,
+        "shape": "saga",
         "set": "SKY",
         "rotated": false,
-        "position": "7"
+        "position": "60"
     },
     {
         "card_name": "e"
     },
     {
-        "card_name": "Grizzled Inspector",
+        "card_name": "Citadel Sentinel",
         "number": 2,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "10"
+        "position": "28"
     },
     {
         "card_name": "Visions of Calamity",
-        "number": 8,
+        "number": 20,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "42"
+        "position": "74"
     },
     {
-        "card_name": "Hack Away",
+        "card_name": "Wastewood Opportunist",
+        "number": 28,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "Corrupted Bondblade",
+        "number": 32,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Departed Guide",
+        "number": 3,
+        "shape": "modal double faced",
+        "set": "SKY",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "Ad Hominem",
         "number": 10,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "14"
+        "position": "62"
     },
     {
-        "card_name": "Red Watch Defector",
-        "number": 17,
+        "card_name": "Why Are The Spirits Angry?",
+        "number": 29,
+        "shape": "saga",
+        "set": "SKY",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "Engulf in Flames",
+        "number": 33,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "6"
+        "position": "18"
     },
     {
         "card_name": "e"
     },
     {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Ad Hominem",
+        "card_name": "Determined Protector",
         "number": 4,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "What Lies Beyond The Veil?",
+        "number": 21,
+        "shape": "saga",
+        "set": "SKY",
+        "rotated": false,
+        "position": "61"
+    },
+    {
+        "card_name": "Despondent Guard",
+        "number": 23,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
         "position": "9"
     },
     {
-        "card_name": "Wastewood Opportunist",
-        "number": 12,
+        "card_name": "Oroza Outcast",
+        "number": 34,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Grizzled Inspector",
+        "number": 5,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "Cunning Stasiscrafter",
+        "number": 13,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "Gaze Into Nothing",
+        "number": 24,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "Red Watch Defector",
+        "number": 35,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
         "position": "13"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Light of Hope",
+        "number": 6,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "Keen Observation",
+        "number": 15,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "Slip Into Shadow",
+        "number": 27,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "Vengeful Broken",
+        "number": 37,
+        "shape": "modal double faced",
+        "set": "SKY",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Red Watch Initiate",
+        "number": 7,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "Let Go",
+        "number": 16,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -139,19 +319,11 @@
     },
     {
         "card_name": "Seza Stalwart",
-        "number": 7,
-        "shape": "transform double faced",
+        "number": 17,
+        "shape": "modal double faced",
         "set": "SKY",
         "rotated": false,
-        "position": "8"
-    },
-    {
-        "card_name": "Why Are The Spirits Angry?",
-        "number": 13,
-        "shape": "saga",
-        "set": "SKY",
-        "rotated": false,
-        "position": "49"
+        "position": "22"
     },
     {
         "card_name": "e"
@@ -166,12 +338,55 @@
         "card_name": "e"
     },
     {
-        "card_name": "Gaze Into Nothing",
-        "number": 9,
+        "card_name": "Shore Up",
+        "number": 18,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "4"
+        "position": "24"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Tormented Mavar",
+        "number": 19,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Woeful Sellam",
+        "number": 22,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -194,91 +409,91 @@
     "a->gold",
     {
         "card_name": "Spiritual Mandate",
-        "number": 38,
+        "number": 60,
         "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "68"
+    },
+    {
+        "card_name": "Sky-Mad Occultist",
+        "number": 58,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "42"
+    },
+    {
+        "card_name": "Champion of the Broken",
+        "number": 45,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "44"
+    },
+    {
+        "card_name": "Ashen Harvest",
+        "number": 41,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "47"
+    },
+    {
+        "card_name": "Ruintender Baloth",
+        "number": 54,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "49"
+    },
+    {
+        "card_name": "Keeper of the Old Ways",
+        "number": 50,
+        "shape": "modal double faced",
         "set": "SKY",
         "rotated": false,
         "position": "39"
     },
     {
-        "card_name": "Sky-Mad Occultist",
-        "number": 36,
-        "shape": "normal",
-        "set": "SKY",
-        "rotated": false,
-        "position": "17"
-    },
-    {
-        "card_name": "Champion of the Broken",
-        "number": 23,
-        "shape": "normal",
-        "set": "SKY",
-        "rotated": false,
-        "position": "19"
-    },
-    {
-        "card_name": "Ashen Harvest",
-        "number": 19,
-        "shape": "normal",
-        "set": "SKY",
-        "rotated": false,
-        "position": "22"
-    },
-    {
-        "card_name": "Ruintender Baloth",
-        "number": 32,
-        "shape": "normal",
-        "set": "SKY",
-        "rotated": false,
-        "position": "24"
-    },
-    {
-        "card_name": "Keeper of the Old Ways",
-        "number": 28,
-        "shape": "transform double faced",
-        "set": "SKY",
-        "rotated": false,
-        "position": "15"
-    },
-    {
         "card_name": "Thirst for Memories",
-        "number": 41,
+        "number": 63,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "18"
+        "position": "43"
     },
     {
         "card_name": "Overwhelming Darkness",
-        "number": 30,
+        "number": 52,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "20"
+        "position": "45"
     },
     {
         "card_name": "Solitary Survivalist",
-        "number": 37,
+        "number": 59,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "21"
+        "position": "46"
     },
     {
         "card_name": "Seer of the Wastewood",
-        "number": 34,
+        "number": 56,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "23"
+        "position": "48"
     },
     {
         "card_name": "Oathsworn Seza",
-        "number": 29,
+        "number": 51,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "16"
+        "position": "41"
     },
     {
         "card_name": "e"
@@ -309,91 +524,91 @@
     },
     {
         "card_name": "Kaya, Prodigal Daughter",
-        "number": 27,
-        "shape": "transform double faced",
+        "number": 49,
+        "shape": "modal double faced",
         "set": "SKY",
         "rotated": false,
-        "position": "46"
+        "position": "77"
     },
     {
         "card_name": "Broken-Bond Battlemage",
-        "number": 21,
+        "number": 43,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "27"
+        "position": "52"
     },
     {
         "card_name": "Candlelight Keeper",
-        "number": 22,
+        "number": 44,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "29"
+        "position": "54"
     },
     {
         "card_name": "Intrepid Survivalist",
-        "number": 26,
+        "number": 48,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "31"
+        "position": "56"
     },
     {
         "card_name": "Seza-Blessed Scholar",
-        "number": 35,
+        "number": 57,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "33"
+        "position": "58"
     },
     {
         "card_name": "Tarnishland Diplomat",
-        "number": 40,
+        "number": 62,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "40"
+        "position": "69"
     },
     {
         "card_name": "Scatter",
-        "number": 33,
+        "number": 55,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "28"
+        "position": "53"
     },
     {
         "card_name": "Reduce to Parts",
-        "number": 31,
+        "number": 53,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "30"
+        "position": "55"
     },
     {
         "card_name": "Sunlit Meditation",
-        "number": 39,
+        "number": 61,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "32"
+        "position": "57"
     },
     {
         "card_name": "What Was Life Like Before?",
-        "number": 42,
+        "number": 64,
         "shape": "saga",
         "set": "SKY",
         "rotated": false,
-        "position": "34"
+        "position": "59"
     },
     {
         "card_name": "Augur of Shadows",
-        "number": 20,
+        "number": 42,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "26"
+        "position": "51"
     },
     {
         "card_name": "e"
@@ -409,11 +624,11 @@
     },
     {
         "card_name": "Enduring Bladesworn",
-        "number": 25,
+        "number": 47,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "25"
+        "position": "50"
     },
     {
         "card_name": "e"
@@ -444,19 +659,19 @@
     },
     {
         "card_name": "Doral of The Red Watch",
-        "number": 24,
+        "number": 46,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "44"
+        "position": "70"
     },
     {
         "card_name": "Yixl, The Necrotyrant",
-        "number": 43,
+        "number": 65,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "48"
+        "position": "79"
     },
     {
         "card_name": "e"
@@ -482,14 +697,19 @@
     "a->colorless",
     {
         "card_name": "Monument to Invasion",
-        "number": 44,
+        "number": 66,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "35"
+        "position": "64"
     },
     {
-        "card_name": "e"
+        "card_name": "Murmuring Volume",
+        "number": 67,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "8"
     },
     {
         "card_name": "e"
@@ -517,11 +737,11 @@
     },
     {
         "card_name": "Silverlight, The Last Kingdom",
-        "number": 45,
+        "number": 68,
         "shape": "normal",
         "set": "SKY",
         "rotated": false,
-        "position": "38"
+        "position": "67"
     },
     {
         "card_name": "e"
@@ -534,6 +754,61 @@
     },
     {
         "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Forest",
+        "number": 73,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "Island",
+        "number": 70,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 72,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "Plains",
+        "number": 69,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 71,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "7"
     },
     {
         "card_name": "er"
@@ -554,7 +829,7 @@
         "shape": "token",
         "set": "SKY",
         "rotated": false,
-        "position": "1"
+        "position": "5"
     },
     {
         "card_name": "Shade",
@@ -562,7 +837,7 @@
         "shape": "token",
         "set": "SKY",
         "rotated": false,
-        "position": "0"
+        "position": "4"
     },
     {
         "card_name": "Spirit",
@@ -570,7 +845,7 @@
         "shape": "token",
         "set": "SKY",
         "rotated": false,
-        "position": "2"
+        "position": "6"
     },
     {
         "card_name": "e"

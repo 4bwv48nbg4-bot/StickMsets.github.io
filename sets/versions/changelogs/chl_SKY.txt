@@ -1,4 +1,125 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+Murmuring Volume added.
+Despondent Guard added.
+Slip Into Shadow added.
+Vengeful Broken added.
+Oroza Outcast added.
+Corrupted Bondblade added.
+Tormented Mavar added.
+Cunning Stasiscrafter added.
+Woeful Sellam added.
+Shore Up added.
+Keen Observation added.
+Let Go added.
+Red Watch Initiate added.
+Determined Protector added.
+Departed Guide added.
+Cast Beyond The Veil added.
+Light of Hope added.
+Who Stands Against Disaster? added.
+What Happened to Rustfell? added.
+What Lies Beyond The Veil? added.
+Why Does Silverlight Stand? added.
+Spiteful Emberrager added.
+Archive of Legacy added.
+
+
+Engulf in Flames
+rules_text: This spell deals 6 damage to target creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Engulf in Flames deals 6 damage to target creature.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Seza Stalwart
+rules_text: Actualize {2}{U} [i]({2}{U}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+Vigilance
+When this creature enters, draw a card, then discard a card. => Embody {2}{U} [i]({2}{U}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+Vigilance
+When this creature enters, draw a card, then discard a card.
+
+Grizzled Inspector
+pt: 1/1 => 1/2
+
+Wastewood Opportunist
+rules_text: Deathtouch
+{1}, Sacrifice another creature: Create a Shard token. => Deathtouch
+{1}, Sacrifice another creature: Create a Shard token. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i]
+flavor_text: [i]“It looks like you won't be needing that anymore.”[/i] => [i]“Oh, this? Dead guy gave it to me. Said he didn't need it.”[/i]
+
+Keeper of the Old Ways
+rules_text: Actualize {1}{W}{U} [i]({1}{W}{U}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+Flying
+At the beginning of your upkeep, create a 1/1 white and black Spirit creature token with flying. => Embody {1}{W}{U} [i]({1}{W}{U}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+Flying
+At the beginning of your upkeep, create a 1/1 white and black Spirit creature token with flying.
+
+Solitary Survivalist
+rules_text: When this creature enters, choose one:
+• Put a +1/+1 counter on this creature. It gains haste until end of turn.
+• This creature fights another target creature you don't control.
+• Create a Shard token. You gain 2 life. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i] => When this creature enters, choose one — 
+• Put a +1/+1 counter on this creature. It gains haste until end of turn.
+• This creature fights another target creature you don't control.
+• Create a Shard token. You gain 2 life. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i]
+
+Scatter
+rules_text: Choose one or more: 
+• Gain control of target creature until end of turn. Untap it. It gains haste until end of turn.
+• Target creature can't block this turn.
+• Return target creature to its owner's hand. => Choose one or more —
+• Gain control of target creature until end of turn. Untap it. It gains haste until end of turn.
+• Target creature can't block this turn.
+• Return target creature to its owner's hand.
+
+Ad Hominem
+rules_text: This spell costs {1} less to cast if you've discarded another card this turn.
+Counter target spell.
+Mayhem {1}{U} [i](You may cast this card from your graveyard for {1}{U} if you discarded it this turn. Timing rules still apply.)[/i] => This spell costs {1} less to cast if you've discarded another card this turn.
+Counter target spell unless its controller pays {3}.
+Mayhem {1}{U} [i](You may cast this card from your graveyard for {1}{U} if you discarded it this turn. Timing rules still apply.)[/i]
+
+Monument to Invasion
+flavor_text: [i]REMEMBER
+MOURN
+SURVIVE[/i] => [i] REMEMBER
+ MOURN
+ SURVIVE[/i]
+
+Yixlid Jailer
+flavor_text: [i]“The great lord Yixl has shown us the way to mastery over life and death.It is my solemn duty to ensure no others may cross the veil.”[/i] => [i]“The great lord Yixl has shown us the way to mastery over life and death. It is my solemn duty to ensure no others may cross the veil.”[/i]
+
+Doral of The Red Watch
+rules_text: Protection from Spirits and from Shades [i](This creature can't be blocked, targeted or dealt damage by Spirits or Shades.)[/i]
+At the beginning of combat on your turn, create a 1/1 red Soldier creature token. That token gains haste until end of turn and attacks this combat if able.
+Whenever a creature you control deals combat damage, if it damaged a player, put a +1/+1 counter on it. Otherwise, each opponent loses 1 life. => Protection from Spirits and from Shades [i](This creature can't be blocked, targeted or dealt damage by Spirits or Shades.)[/i]
+At the beginning of combat on your turn, create a 1/1 red Soldier creature token with haste. It attacks this combat if able.
+Whenever a creature you control deals combat damage, if it damaged a player, put a +1/+1 counter on it. Otherwise, each opponent loses 1 life.
+
+Visions of Calamity
+rules_text: Reveal the top seven cards of your library. An opponent chooses two and shuffles them into your deck. You choose two and add them to your hand. Put each other card revealed this way into your graveyard. => Reveal the top seven cards of your library. An opponent chooses two of them and shuffles them into your deck. You choose two of them and put them to your hand. Put each other card revealed this way into your graveyard.
+
+Kaya, Prodigal Daughter
+rules_text: Actualize {3}{W}{B}[i](Create a token of this planeswalker's back face attached to it. Actualize only as a sorcery.)[/i]
+[+1]: Scry 1. You may exile a creature you control. If you do, draw a card.
+[-3]: Create a token that's a copy of a creature card exiled with Kaya, except it's a 1/1 black and white Spirit creature token with flying in addition to its other types. => Embody {3}{W}{B} [i]({3}{W}{B}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+[+1]: Scry 1. You may exile a creature you control. If you do, draw a card.
+[-3]: Create a token that's a copy of a creature card exiled with Kaya, except it's a 1/1 black and white Spirit creature token with flying in addition to its other types.
+special_text: Actualize {3}{W}{B}[i](Create a token of this planeswalker's back face attached to it. Actualize only as a sorcery.)[/i]
+[+1]: Scry 1. You may exile a creature you control. If you do, draw a card.
+[-3]: Create a token that's a copy of a creature card exiled with Kaya, except it's a 1/1 black and white Spirit creature token with flying in addition to its other types. => Embody {3}{W}{B} [i]({3}{W}{B}: Create a token of this creature's back face attached to it. Actualize only as a sorcery.)[/i]
+[+1]: Scry 1. You may exile a creature you control. If you do, draw a card.
+[-3]: Create a token that's a copy of a creature card exiled with Kaya, except it's a 1/1 black and white Spirit creature token with flying in addition to its other types.
+
+Blood Eclipse
+rules_text: Nonbasic lands lose all abilities that aren't mana abilities.
+{1}{R}: Put an eclipse counter on this enchantment.
+As long as there are five or more eclipse counters on here, nonbasic lands are Mountains. => Nonbasic lands lose all abilities that aren't mana abilities.
+{1}{R}: Put an eclipse counter on this enchantment. Activate only as a sorcery.
+As long as there are five or more eclipse counters on this enchantment, nonbasic lands are Mountains.
+
+
+VERSION 4 CHANGELOG
 ====================
 
 No changes.

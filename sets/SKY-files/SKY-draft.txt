@@ -1,1 +1,1040 @@
-This file doesn't contain anything. Exported files can be found in the name-files folder with the same name you saved as.
+﻿[CustomCards]
+	[
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/0.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/1.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/2.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/3.png"
+			}
+		},
+		{
+			"name": "Shade",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Shade",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/4.png"
+			}
+		},
+		{
+			"name": "Shard",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Shard",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/5.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spirit",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/6.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/7.png"
+			}
+		},
+		{
+			"name": "Murmuring Volume",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact — Book",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/8.png"
+			}
+		},
+		{
+			"name": "Despondent Guard",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Elf Knight",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/9.png"
+			}
+		},
+		{
+			"name": "Slip Into Shadow",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/10.png"
+			}
+		},
+		{
+			"name": "Gaze Into Nothing",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/11.png"
+			}
+		},
+		{
+			"name": "Viashino Seeker",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Lizard Scout",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/12.png"
+			}
+		},
+		{
+			"name": "Red Watch Defector",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Azra Rogue",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/13.png"
+			}
+		},
+		{
+			"name": "Vengeful Broken",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Shade Warrior",
+			"collector_number": "37",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/14_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/14_front.png"
+			}
+		},
+		{
+			"name": "Oroza Outcast",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Cat Berserker",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/16.png"
+			}
+		},
+		{
+			"name": "Corrupted Bondblade",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Elf Knight",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/17.png"
+			}
+		},
+		{
+			"name": "Engulf in Flames",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Instant",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/18.png"
+			}
+		},
+		{
+			"name": "Tormented Mavar",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Bird Wizard",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/19.png"
+			}
+		},
+		{
+			"name": "Cunning Stasiscrafter",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Azra Wizard",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/20.png"
+			}
+		},
+		{
+			"name": "Woeful Sellam",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Merfolk Survivor",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/21.png"
+			}
+		},
+		{
+			"name": "Seza Stalwart",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "17",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/22_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/22_front.png"
+			}
+		},
+		{
+			"name": "Shore Up",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/24.png"
+			}
+		},
+		{
+			"name": "Keen Observation",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/25.png"
+			}
+		},
+		{
+			"name": "Let Go",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Instant",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/26.png"
+			}
+		},
+		{
+			"name": "Grizzled Inspector",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Soldier",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/27.png"
+			}
+		},
+		{
+			"name": "Citadel Sentinel",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/28.png"
+			}
+		},
+		{
+			"name": "Red Watch Initiate",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard Knight",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/29.png"
+			}
+		},
+		{
+			"name": "Determined Protector",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Elf Knight",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/30.png"
+			}
+		},
+		{
+			"name": "Departed Guide",
+			"rarity": "common",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Creature — Spirit Cleric",
+			"collector_number": "3",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/31_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/31_front.png"
+			}
+		},
+		{
+			"name": "Cast Beyond The Veil",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/33.png"
+			}
+		},
+		{
+			"name": "Light of Hope",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/34.png"
+			}
+		},
+		{
+			"name": "Wastewood Opportunist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Lizard Rogue",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/35.png"
+			}
+		},
+		{
+			"name": "Hack Away",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/36.png"
+			}
+		},
+		{
+			"name": "Why Are The Spirits Angry?",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/37.png"
+			}
+		},
+		{
+			"name": "Who Stands Against Disaster?",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/38.png"
+			}
+		},
+		{
+			"name": "Keeper of the Old Ways",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{W}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "50",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/39_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/39_front.png"
+			}
+		},
+		{
+			"name": "Oathsworn Seza",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/41.png"
+			}
+		},
+		{
+			"name": "Sky-Mad Occultist",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}{B}",
+			"type": "Creature — Lizard Warlock",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/42.png"
+			}
+		},
+		{
+			"name": "Thirst for Memories",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Instant",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/43.png"
+			}
+		},
+		{
+			"name": "Champion of the Broken",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Creature — Shade Berserker",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/44.png"
+			}
+		},
+		{
+			"name": "Overwhelming Darkness",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/45.png"
+			}
+		},
+		{
+			"name": "Solitary Survivalist",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Creature — Human Nomad",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/46.png"
+			}
+		},
+		{
+			"name": "Ashen Harvest",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Sorcery",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/47.png"
+			}
+		},
+		{
+			"name": "Seer of the Wastewood",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Elf Druid Survivor",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/48.png"
+			}
+		},
+		{
+			"name": "Ruintender Baloth",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{W}",
+			"type": "Creature — Beast",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/49.png"
+			}
+		},
+		{
+			"name": "Enduring Bladesworn",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/50.png"
+			}
+		},
+		{
+			"name": "Augur of Shadows",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Bird Spirit",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/51.png"
+			}
+		},
+		{
+			"name": "Broken-Bond Battlemage",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Creature — Elf Knight Wizard",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/52.png"
+			}
+		},
+		{
+			"name": "Scatter",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Sorcery",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/53.png"
+			}
+		},
+		{
+			"name": "Candlelight Keeper",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Creature — Elf Druid",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/54.png"
+			}
+		},
+		{
+			"name": "Reduce to Parts",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Sorcery",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/55.png"
+			}
+		},
+		{
+			"name": "Intrepid Survivalist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Human Nomad",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/56.png"
+			}
+		},
+		{
+			"name": "Sunlit Meditation",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Enchantment",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/57.png"
+			}
+		},
+		{
+			"name": "Seza-Blessed Scholar",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Creature — Elf Survivor",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/58.png"
+			}
+		},
+		{
+			"name": "What Was Life Like Before?",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/59.png"
+			}
+		},
+		{
+			"name": "What Happened to Rustfell?",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/60.png"
+			}
+		},
+		{
+			"name": "What Lies Beyond The Veil?",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/61.png"
+			}
+		},
+		{
+			"name": "Ad Hominem",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/62.png"
+			}
+		},
+		{
+			"name": "Why Does Silverlight Stand?",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/63.png"
+			}
+		},
+		{
+			"name": "Monument to Invasion",
+			"rarity": "rare",
+			"mana_cost": "{7}",
+			"type": "Artifact",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/64.png"
+			}
+		},
+		{
+			"name": "Yixlid Jailer",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Zombie Wizard",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/65.png"
+			}
+		},
+		{
+			"name": "Rend The Mind",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/66.png"
+			}
+		},
+		{
+			"name": "Silverlight, The Last Kingdom",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Legendary Land",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/67.png"
+			}
+		},
+		{
+			"name": "Spiritual Mandate",
+			"rarity": "rare",
+			"mana_cost": "{X}{W}{U}",
+			"type": "Instant",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/68.png"
+			}
+		},
+		{
+			"name": "Tarnishland Diplomat",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Human Knight",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/69.png"
+			}
+		},
+		{
+			"name": "Doral of The Red Watch",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{W}{B}",
+			"type": "Legendary Creature — Human Knight",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/70.png"
+			}
+		},
+		{
+			"name": "Spiteful Emberrager",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}",
+			"type": "Creature — Shade Knight",
+			"collector_number": "36",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/71_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/71_front.png"
+			}
+		},
+		{
+			"name": "Azra Thoughtbinder",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Azra Wizard",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/73.png"
+			}
+		},
+		{
+			"name": "Visions of Calamity",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Instant",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/74.png"
+			}
+		},
+		{
+			"name": "Archive of Legacy",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/75.png"
+			}
+		},
+		{
+			"name": "War-Wing Seza",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Bird Spirit",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/76.png"
+			}
+		},
+		{
+			"name": "Kaya, Prodigal Daughter",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Legendary Planeswalker — Kaya",
+			"collector_number": "49",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://stickmsets.github.io/sets/SKY-files/img/77_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/77_front.png"
+			}
+		},
+		{
+			"name": "Yixl, The Necrotyrant",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{U}{B}{R}",
+			"type": "Legendary Creature — Zombie Wizard",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/79.png"
+			}
+		},
+		{
+			"name": "Blood Eclipse",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}",
+			"type": "Enchantment",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/80.png"
+			}
+		},
+		{
+			"name": "How Much Time is Left?",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Saga Case",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://stickmsets.github.io/sets/SKY-files/img/81.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Monument to Invasion
+	2 Yixlid Jailer
+	2 Rend The Mind
+	2 Silverlight, The Last Kingdom
+	2 Spiritual Mandate
+	2 Tarnishland Diplomat
+	2 Doral of The Red Watch
+	2 Spiteful Emberrager
+	2 Azra Thoughtbinder
+	2 Visions of Calamity
+	2 Archive of Legacy
+	2 War-Wing Seza
+	1 Kaya, Prodigal Daughter
+	1 Yixl, The Necrotyrant
+	1 Blood Eclipse
+	1 How Much Time is Left?
+[uncommon(3)]
+	4 Wastewood Opportunist
+	4 Hack Away
+	4 Why Are The Spirits Angry?
+	4 Who Stands Against Disaster?
+	4 Keeper of the Old Ways
+	4 Oathsworn Seza
+	4 Sky-Mad Occultist
+	4 Thirst for Memories
+	4 Champion of the Broken
+	4 Overwhelming Darkness
+	4 Solitary Survivalist
+	4 Ashen Harvest
+	4 Seer of the Wastewood
+	4 Ruintender Baloth
+	4 Enduring Bladesworn
+	4 Augur of Shadows
+	4 Broken-Bond Battlemage
+	4 Scatter
+	4 Candlelight Keeper
+	4 Reduce to Parts
+	4 Intrepid Survivalist
+	4 Sunlit Meditation
+	4 Seza-Blessed Scholar
+	4 What Was Life Like Before?
+	4 What Happened to Rustfell?
+	4 What Lies Beyond The Veil?
+	4 Ad Hominem
+	4 Why Does Silverlight Stand?
+[common(6)]
+	8 Murmuring Volume
+	8 Despondent Guard
+	8 Slip Into Shadow
+	8 Gaze Into Nothing
+	8 Viashino Seeker
+	8 Red Watch Defector
+	8 Vengeful Broken
+	8 Oroza Outcast
+	8 Corrupted Bondblade
+	8 Engulf in Flames
+	8 Tormented Mavar
+	8 Cunning Stasiscrafter
+	8 Woeful Sellam
+	8 Seza Stalwart
+	8 Shore Up
+	8 Keen Observation
+	8 Let Go
+	8 Grizzled Inspector
+	8 Citadel Sentinel
+	8 Red Watch Initiate
+	8 Determined Protector
+	8 Departed Guide
+	8 Cast Beyond The Veil
+	8 Light of Hope
+[common | masterpiece(1)]
+	8 Murmuring Volume
+	8 Despondent Guard
+	8 Slip Into Shadow
+	8 Gaze Into Nothing
+	8 Viashino Seeker
+	8 Red Watch Defector
+	8 Vengeful Broken
+	8 Oroza Outcast
+	8 Corrupted Bondblade
+	8 Engulf in Flames
+	8 Tormented Mavar
+	8 Cunning Stasiscrafter
+	8 Woeful Sellam
+	8 Seza Stalwart
+	8 Shore Up
+	8 Keen Observation
+	8 Let Go
+	8 Grizzled Inspector
+	8 Citadel Sentinel
+	8 Red Watch Initiate
+	8 Determined Protector
+	8 Departed Guide
+	8 Cast Beyond The Veil
+	8 Light of Hope
+[foil(1)]
+	12 Murmuring Volume
+	12 Despondent Guard
+	12 Slip Into Shadow
+	12 Gaze Into Nothing
+	12 Viashino Seeker
+	12 Red Watch Defector
+	12 Vengeful Broken
+	12 Oroza Outcast
+	12 Corrupted Bondblade
+	12 Engulf in Flames
+	12 Tormented Mavar
+	12 Cunning Stasiscrafter
+	12 Woeful Sellam
+	12 Seza Stalwart
+	12 Shore Up
+	12 Keen Observation
+	12 Let Go
+	12 Grizzled Inspector
+	12 Citadel Sentinel
+	12 Red Watch Initiate
+	12 Determined Protector
+	12 Departed Guide
+	12 Cast Beyond The Veil
+	12 Light of Hope
+	6 Wastewood Opportunist
+	6 Hack Away
+	6 Why Are The Spirits Angry?
+	6 Who Stands Against Disaster?
+	6 Keeper of the Old Ways
+	6 Oathsworn Seza
+	6 Sky-Mad Occultist
+	6 Thirst for Memories
+	6 Champion of the Broken
+	6 Overwhelming Darkness
+	6 Solitary Survivalist
+	6 Ashen Harvest
+	6 Seer of the Wastewood
+	6 Ruintender Baloth
+	6 Enduring Bladesworn
+	6 Augur of Shadows
+	6 Broken-Bond Battlemage
+	6 Scatter
+	6 Candlelight Keeper
+	6 Reduce to Parts
+	6 Intrepid Survivalist
+	6 Sunlit Meditation
+	6 Seza-Blessed Scholar
+	6 What Was Life Like Before?
+	6 What Happened to Rustfell?
+	6 What Lies Beyond The Veil?
+	6 Ad Hominem
+	6 Why Does Silverlight Stand?
+	2 Monument to Invasion
+	2 Yixlid Jailer
+	2 Rend The Mind
+	2 Silverlight, The Last Kingdom
+	2 Spiritual Mandate
+	2 Tarnishland Diplomat
+	2 Doral of The Red Watch
+	2 Spiteful Emberrager
+	2 Azra Thoughtbinder
+	2 Visions of Calamity
+	2 Archive of Legacy
+	2 War-Wing Seza
+	1 Kaya, Prodigal Daughter
+	1 Yixl, The Necrotyrant
+	1 Blood Eclipse
+	1 How Much Time is Left?
+[wildcard(1)]
+	6 Murmuring Volume
+	6 Despondent Guard
+	6 Slip Into Shadow
+	6 Gaze Into Nothing
+	6 Viashino Seeker
+	6 Red Watch Defector
+	6 Vengeful Broken
+	6 Oroza Outcast
+	6 Corrupted Bondblade
+	6 Engulf in Flames
+	6 Tormented Mavar
+	6 Cunning Stasiscrafter
+	6 Woeful Sellam
+	6 Seza Stalwart
+	6 Shore Up
+	6 Keen Observation
+	6 Let Go
+	6 Grizzled Inspector
+	6 Citadel Sentinel
+	6 Red Watch Initiate
+	6 Determined Protector
+	6 Departed Guide
+	6 Cast Beyond The Veil
+	6 Light of Hope
+	15 Wastewood Opportunist
+	15 Hack Away
+	15 Why Are The Spirits Angry?
+	15 Who Stands Against Disaster?
+	15 Keeper of the Old Ways
+	15 Oathsworn Seza
+	15 Sky-Mad Occultist
+	15 Thirst for Memories
+	15 Champion of the Broken
+	15 Overwhelming Darkness
+	15 Solitary Survivalist
+	15 Ashen Harvest
+	15 Seer of the Wastewood
+	15 Ruintender Baloth
+	15 Enduring Bladesworn
+	15 Augur of Shadows
+	15 Broken-Bond Battlemage
+	15 Scatter
+	15 Candlelight Keeper
+	15 Reduce to Parts
+	15 Intrepid Survivalist
+	15 Sunlit Meditation
+	15 Seza-Blessed Scholar
+	15 What Was Life Like Before?
+	15 What Happened to Rustfell?
+	15 What Lies Beyond The Veil?
+	15 Ad Hominem
+	15 Why Does Silverlight Stand?
+	7 Monument to Invasion
+	7 Yixlid Jailer
+	7 Rend The Mind
+	7 Silverlight, The Last Kingdom
+	7 Spiritual Mandate
+	7 Tarnishland Diplomat
+	7 Doral of The Red Watch
+	7 Spiteful Emberrager
+	7 Azra Thoughtbinder
+	7 Visions of Calamity
+	7 Archive of Legacy
+	7 War-Wing Seza
+	4 Kaya, Prodigal Daughter
+	4 Yixl, The Necrotyrant
+	4 Blood Eclipse
+	4 How Much Time is Left?
